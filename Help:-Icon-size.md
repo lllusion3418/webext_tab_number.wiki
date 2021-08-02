@@ -1,0 +1,5 @@
+This only refers to the size the text canvas is rendered at, not the actual physical size of the icon in the toolbar (which this extension has no control over).
+
+The size is specified in [CSS pixels](https://developer.mozilla.org/en-US/docs/Glossary/CSS_pixel) which differ (in general) from actual display-pixels.
+
+According to [the documentation](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/manifest.json/browser_action#choosing_icon_sizes) the size in display-pixels is supposed to be `16 * window.devicePixelRatio`. On most traditional displays this seems to correspond to 16 CSS pixels (see [this](https://developer.mozilla.org/en-US/docs/Web/CSS/length)) but in practice I think you can tell the difference between 16px and 32px. This advice is also meant for raster graphics images.
